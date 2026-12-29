@@ -1,0 +1,10 @@
+{
+    "name":  "tokentrim",
+    "description":  "Context packer and token reducer that strips ANSI/timestamps, collapses duplicate log lines, ignores junk folders, and estimates token savings.",
+    "version":  "1.0.0",
+    "author":  {
+                   "name":  "AliMalekian"
+               },
+    "repository":  "https://github.com/AliMalekian/tokentrim-cli",
+    "skills":  "./skills"
+}

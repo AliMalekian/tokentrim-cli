@@ -1,0 +1,13 @@
+{
+    "name":  "tokentrim",
+    "displayName":  "TokenTrim",
+    "description":  "Context packer and token reducer that strips ANSI/timestamps, collapses duplicate log lines, ignores junk folders, and estimates token savings.",
+    "version":  "1.0.0",
+    "logo":  "assets/logo.png",
+    "repository":  "https://github.com/AliMalekian/tokentrim-cli",
+    "suggestedPrompts":  [
+                             "Trim a noisy log file with TokenTrim to save tokens",
+                             "Pack this project folder into a clean Markdown context",
+                             "Estimate token savings on my test output"
+                         ]
+}
